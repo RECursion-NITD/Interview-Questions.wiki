@@ -2,8 +2,7 @@
 
 The company got in contact after I participated in ACM ICPC regionals.
 
-##Online coding round on CodeChef.
-Link to contest - https://www.codechef.com/DI15R080
+##[Online coding round on CodeChef](https://www.codechef.com/DI15R080)
 
 After the online round there was supposed to be three Algorithmic rounds (on skype), out of which one was supposed to clear two.
 
