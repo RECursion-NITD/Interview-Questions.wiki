@@ -3,7 +3,9 @@
 ##Skype-1
 
 a) 25 horses puzzle .which ds to use and y?
+
 b) Count ways to reach the n’th stair(expected Logarithm solution not O(n))
+
 c) some math puzzle
 
 ##Skype-2
@@ -21,8 +23,11 @@ d) again some puzzle
 ##Skype-3
 
 a) how photos in fb load images asynchronously . what is the logic behind it?
+
 b) what is bipartite graph
+
 c) what is the main use of bbst
+
 d) Explain Normalization and transaction
 
 ##Final
