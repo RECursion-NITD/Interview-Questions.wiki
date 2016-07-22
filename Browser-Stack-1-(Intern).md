@@ -1,4 +1,4 @@
-Browser Stack (Intern)
+#Browser Stack (Intern)
 
 * First an online assignment followed by a phone interview.
 * Questions starting with Tell me about yourself. 
