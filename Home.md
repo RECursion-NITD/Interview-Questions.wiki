@@ -11,6 +11,7 @@ The following experiences are contributed by NIT Durgapur students and alumni.
 * [DE-Shaw-2-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/DE-Shaw-2-(Intern))
 * [DE-Shaw-3-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/DE-Shaw-3-(Intern))
 * [Directi-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Directi-1)
+* [Directi-2](https://github.com/RECursion-NITD/Interview-Questions/wiki/Directi-2)
 * [Grey-Orange-Robotics-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Grey-Orange-Robotics-1)
 * [Microsoft-1--(Intern-&-Job)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Microsoft-1--(Intern-&-Job))
 * [Nearbuy-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Nearbuy-1)
@@ -20,4 +21,3 @@ The following experiences are contributed by NIT Durgapur students and alumni.
 * [Toppr-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Toppr-1)
 * [Tracxn-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Tracxn-1)
 * [Uber-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Uber-1)
-* [Directi(Full time)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Directi-(Full-time))
