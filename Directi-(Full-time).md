@@ -1,5 +1,5 @@
 # First Skype:
-    Given a number N. Find the number of numbers having N bits which don't have two consecutive zeros in their binary representation.
+    Given a number N. Find the number of numbers having N bits which don't have two consecutive zeros in their binary representation. He was expecting Log(n) time complexity solution. Discussion on how to solve linear equations using matrix exponentiation method and how to design transformation matrix for that.
 	
 # Second Skype:
     There are M subjects. Given a matrix of M*N. Any cell score(i,j) represents the score you will get after spending j hours on ith subject. You have T hours. Maximize the score you can get in T hours. It is guaranteed that score[i][j]<=score[i][j+1]. You can read any subject at most once.
