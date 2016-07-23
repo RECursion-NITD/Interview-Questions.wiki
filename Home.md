@@ -1,4 +1,5 @@
 Please fill [this form](http://goo.gl/forms/kPUhBgTP7JX00tXH3) to share your interview experience.
+The following experiences are contributed by NIT Durgapur students and alumni.
 
 * [Amazon-1-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Amazon-1-(Intern))
 * [Amazon-2-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Amazon-2-(Intern))
