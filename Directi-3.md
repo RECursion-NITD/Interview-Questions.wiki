@@ -8,7 +8,7 @@ find the longest subset of an array having continuous numbers. (expected o(n) ti
   ans : use hashmap, it inserts,deletes search in o(1) or else use unordered set(worst case search is o(n))
 
 #Round 2 algo
-* given a paranthesis string which is balanced, then find the number of ways in which we can divide it into 2 groups x and y such that both the groups are paranthesis balanced.
+given a paranthesis string which is balanced, then find the number of ways in which we can divide it into 2 groups x and y such that both the groups are paranthesis balanced.
   for eg : (()) -- ans is 6
 
 #Round 3 algo
