@@ -6,6 +6,7 @@ The following experiences are contributed by NIT Durgapur students and alumni.
 * [Amazon-3](https://github.com/RECursion-NITD/Interview-Questions/wiki/Amazon-3)
 * [Amazon-4-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Amazon-4-(Intern))
 * [Amazon-5](https://github.com/RECursion-NITD/Interview-Questions/wiki/Amazon-5)
+* [Amazon-6-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Amazon-6-(Intern))
 * [Browser-Stack-1-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Browser-Stack-1-(Intern))
 * [CodeNation-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/CodeNation-1)
 * [DE-Shaw-1-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/DE-Shaw-1-(Intern))
