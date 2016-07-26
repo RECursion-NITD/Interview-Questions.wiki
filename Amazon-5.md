@@ -8,11 +8,13 @@
 http://www.geeksforgeeks.org/find-possible-words-phone-digits/
 
 2. Given a matrix where elements are insertd as 1 to n in row 0, n+1 to 2n in row 1 and so on till n^2 and you traverse the matrix in spiral manner, find the kth number you will visit
-eg. n = 3
-matrix
-1 2 3
-4 5 6
-7 8 9
+eg. n = 3. matrix:
+
+  1 2 3
+
+  4 5 6
+
+  7 8 9
 
 k = 4, output: 6
 k = 6, output: 8
