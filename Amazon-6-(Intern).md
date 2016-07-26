@@ -6,9 +6,13 @@ Online coding round with 20 MCQs and and 2 programming questions which were:
 1. Find the first non-repeating alphabet in the given word else print ""-1"". e.g.- w in twitter
 2. Given a nXn matrix which is filled with the no.s 1 to n^2 in row major order. Given k, find the kth no. when traversed in spiral order.
 e.g.:
+
   1 2 3
+
   4 5 6
+
   7 8 9
+
   if k=6, output 8.
 
 ##2nd Round
