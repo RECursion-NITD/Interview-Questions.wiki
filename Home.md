@@ -16,6 +16,7 @@ The following experiences are contributed by NIT Durgapur students and alumni.
 * [Directi-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Directi-1)
 * [Directi-2](https://github.com/RECursion-NITD/Interview-Questions/wiki/Directi-2)
 * [Directi-3](https://github.com/RECursion-NITD/Interview-Questions/wiki/Directi-3)
+* [Directi-4](https://github.com/RECursion-NITD/Interview-Questions/wiki/Directi-4)
 * [Grey-Orange-Robotics-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Grey-Orange-Robotics-1)
 * [Microsoft-1--(Intern-&-Job)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Microsoft-1--(Intern-&-Job))
 * [Nearbuy-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Nearbuy-1)
