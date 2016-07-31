@@ -21,6 +21,7 @@ Technical Round of about 40 minutes.
 * Given a number, print it in words. Example.
 
 **Input**: 919
+
 **Output**: Nine Hundred Nineteen
 
 * Few very basic conceptual questions on array, stack, linked lists
