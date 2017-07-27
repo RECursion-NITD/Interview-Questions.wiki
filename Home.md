@@ -23,6 +23,7 @@ The following experiences are contributed by NIT Durgapur students and alumni.
 * [Directi-5](https://github.com/RECursion-NITD/Interview-Questions/wiki/Directi-5)
 * [Envestnet-Yodlee-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Envestnet-Yodlee-1)
 * [Envestnet-Yodlee-2](https://github.com/RECursion-NITD/Interview-Questions/wiki/Envestnet-Yodlee-2)
+* [FactSet-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/FactSet-1)
 * [Grey-Orange-Robotics-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Grey-Orange-Robotics-1)
 * [MAQ-Software-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/MAQ-Software-1)
 * [Microsoft-1-(Intern-&-Job)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Microsoft-1--(Intern-&-Job))
