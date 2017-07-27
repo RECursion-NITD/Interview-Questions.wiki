@@ -17,11 +17,11 @@ http://www.geeksforgeeks.org/function-to-check-if-a-singly-linked-list-is-palind
 
 b) a linked list comprising of binary digits..arrange the nodes in such a way that all 1's come after 0's. T(n)=O(n) S(n)=O(1)  eg: 1->0->0->1 ==0->0->1->1
 
-c)Remove duplicates in a string http://www.geeksforgeeks.org/recursively-remove-adjacent-duplicates-given-string/
+c) Remove duplicates in a string http://www.geeksforgeeks.org/recursively-remove-adjacent-duplicates-given-string/
 
-d)Print a binary tree level order but starting from leftmost node to rightmost(not from root to leaf) ..I used a map to do this.
+d) Print a binary tree level order but starting from leftmost node to rightmost(not from root to leaf) ..I used a map to do this.
 
-e)Sliding window problem (using heap)
+e) Sliding window problem (using heap)
 
 (3) Technical PI
 
