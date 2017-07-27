@@ -33,3 +33,4 @@ The following experiences are contributed by NIT Durgapur students and alumni.
 * [Zenefits-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Zenefits-1)
 * [Zomato-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Zomato-1)
 * [Zomato-2](https://github.com/RECursion-NITD/Interview-Questions/wiki/Zomato-2)
+* [Zomato-3](https://github.com/RECursion-NITD/Interview-Questions/wiki/Zomato-3)
