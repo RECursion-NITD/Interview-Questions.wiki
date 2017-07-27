@@ -5,8 +5,8 @@
 (1) Pen&Paper-3 questions
 
 a) printing a matrix(odd dimensions) in spiral order starting from the centre of the matrix.
-b) a question based on binary search and lower bound function c)a 24hr time format string is given (eg:11:30).
-c) Find the next palindromic time (ans:12:21)
+b) a question based on binary search and lower bound function
+c) a 24hr time format string is given (eg:11:30). Find the next palindromic time (ans:12:21)
 
 (2) Technical PI
 
