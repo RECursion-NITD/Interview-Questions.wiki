@@ -70,9 +70,13 @@ iii. Discussion about my summer internship (ios project)
 Asked me to develop one module.
 
 iv. You are given one log of company's system status in a csv file.
-      like :       System 1  shut down 10.00
-                   System 2  started       11.00
+
+like :       System 1  shut down 10.00
+
+                   System 2  started     11.00
+
                    System 3  crashed     10.50 
+
                    System 1  crashed     10.40
 
 you will be given some query(like ho many times System 1 crashed). which DS is most useful & how??
