@@ -34,7 +34,6 @@ The following experiences are contributed by NIT Durgapur students and alumni.
 * [Microsoft-1-(Intern-&-Job)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Microsoft-1--(Intern-&-Job))
 * [Microsoft-2-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Microsoft-2-(Intern))
 * [Microsoft-3-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Microsoft-3-(Intern))
-* [Microsoft-3-(Intern)](https://github.com/RECursion-NITD/Interview-Questions/wiki/Microsoft-3-(Intern))
 * [Nearbuy-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Nearbuy-1)
 * [NestAway-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/NestAway-1)
 * [Oracle-1](https://github.com/RECursion-NITD/Interview-Questions/wiki/Oracle-1)
