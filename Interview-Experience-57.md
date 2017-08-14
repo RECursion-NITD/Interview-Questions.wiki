@@ -1,1 +1,0 @@
-[Geeksforgeeks](http://www.geeksforgeeks.org/goldman-sachs-interview-experience-set-27-campus-internship/)
