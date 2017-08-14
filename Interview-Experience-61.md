@@ -1,9 +1,9 @@
 1st Round:
 
 4 sections:
-Communication Skills
-Software Engineering Aptitude
-General Computer Science
+Communication Skills,
+Software Engineering Aptitude,
+General Computer Science,
 Coding Questions
 
 NOTE: Speed is the key in this round, no negative marking was there so try to attempt all. 
