@@ -53,15 +53,21 @@ Ex:
 Output:
 
 1->2->3->NULL
+
 |  |  |
+
 v  v  v
 
 4->5->6->NULL
+
 |  |  |
+
 v  v  v
 
 7->8->9->NULL
+
 |  |  |
+
 v  v  v
 
 --NULL-
