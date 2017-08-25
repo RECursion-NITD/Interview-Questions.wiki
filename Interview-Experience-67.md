@@ -2,7 +2,7 @@
 
 #2017
 
-Goldman Sachs visited our campus for the very first time for FT and internship.
+The company visited our campus for the very first time for FT and internship.
 
 The selection process consisted of an online round followed by 4 F2F Technical rounds.
 
