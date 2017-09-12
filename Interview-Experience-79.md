@@ -4,7 +4,7 @@
 
 1.Online Test (1hr 30mins):
 
-     It was an easy round which contained 60 aptitude questions (Maths, logical reasoning, Verbal) and 30 core java questions. Cutoff was 60% for aptitude questions and 40% for core java questions.
+It was an easy round which contained 60 aptitude questions (Maths, logical reasoning, Verbal) and 30 core java questions. Cutoff was 60% for aptitude questions and 40% for core java questions.
 
 2. Technical Interview (30 mins):
 
