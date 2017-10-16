@@ -1,6 +1,10 @@
 #2017
 
-#ResearchEngineer
+##ResearchEngineer
+
+#ECEStudent
+
+ECE students were asked questions related to their subject only. And CSE students were asked questions related to CSE subjects only.
 
 Students were shortlisted for Personal Interview round based on CGPA.
 
