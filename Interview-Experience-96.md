@@ -41,7 +41,7 @@ Round 3 (HR):
 
 2. Since my 10th,12th marks were very good he asked then why such low grades in college.
  
-3. Why did you join NIT DGP, if you were getting NIT in your state. What were the problems you faced when you joined the college, how did you tackle it?
+3. Why did you join this college, if you were getting NIT in your state. What were the problems you faced when you joined the college, how did you tackle it?
 
 4. Did you sit for other companies? Why you didn't clear them? 
 
