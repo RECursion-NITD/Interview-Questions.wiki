@@ -6,15 +6,17 @@ Round 1 (Coding Round):
 
 1)
 
-![Question1-i](https://drive.google.com/file/d/0B8jklHMJ_Rr-aFBRc2RLSEY4cFk/view?usp=sharing)
-![Question1-ii](https://drive.google.com/file/d/0B8jklHMJ_Rr-M3NwbmplRnZlczA/view?usp=sharing)
-![Question1-iii](https://drive.google.com/file/d/0B8jklHMJ_Rr-ZkFxWnJOTHFHQTQ/view?usp=sharing)
+[Question1-a](https://drive.google.com/file/d/0B8jklHMJ_Rr-aFBRc2RLSEY4cFk/view?usp=sharing)
+
+[Question1-b](https://drive.google.com/file/d/0B8jklHMJ_Rr-M3NwbmplRnZlczA/view?usp=sharing)
+
+[Question1-c](https://drive.google.com/file/d/0B8jklHMJ_Rr-ZkFxWnJOTHFHQTQ/view?usp=sharing)
 
 2)
 
-![Question2-i](https://drive.google.com/file/d/0B8jklHMJ_Rr-cnptV3JwcDNOVHc/view?usp=sharing)
-![Question2-ii](https://drive.google.com/file/d/0B8jklHMJ_Rr-QWxncGZ2U182SHc/view?usp=sharing)
-![check](https://drive.google.com/drive/folders/0B8jklHMJ_Rr-R3l0RmY3UzFWX28)
+[Question2-a](https://drive.google.com/file/d/0B8jklHMJ_Rr-cnptV3JwcDNOVHc/view?usp=sharing)
+
+[Question2-b](https://drive.google.com/file/d/0B8jklHMJ_Rr-QWxncGZ2U182SHc/view?usp=sharing)
 
 It seems that I didn't take screenshot of one of the questions from 1st round.
 
@@ -23,6 +25,7 @@ Round 2:
 #1) Write a program to find common elements from two ArrayList of Integers, without using a Set or Map.
 public ArrayList<Integer>  getDeDupedList(ArrayList<Integer> originalList1, ArrayList<Integer> originalList2 )
 {
+
 }
  
 Returns the list of common elements between the two input lists.
@@ -46,7 +49,7 @@ Returns the resume ID.
 b) Now, without restarting the tomcat7/jetty server, 
  when a request is made 
  
-/api/getResume/<ID>
+/api/getResume/ID
  
 GET request.
 Gives back the candidate resume details in same json format 
