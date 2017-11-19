@@ -4,9 +4,10 @@
 
 Online Round -
 
-a) Given n number of two times, find angular difference between the hands of the clock
+- Given n number of two times, find angular difference between the hands of the clock
 
-b) Given an array of N elements and each element can be equivalent to 10^9. There will be k queries, each query will be an integer X in between 0 to N-1 (both inclusive). For each query, you have to return the product of all the elements of the array % M except the element at position X.
+- Given an array of N elements and each element can be equivalent to 10^9. There will be k queries, each query will be an integer X in between 0 to N-1 (both inclusive). For each query, you have to return the product of all the elements of the array % M except the element at position X.
+
 N <= 10^6
 Ai <= 10^9
 k <= 10^6
