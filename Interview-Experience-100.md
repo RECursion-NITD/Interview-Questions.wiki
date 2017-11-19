@@ -9,16 +9,25 @@ Online Round -
 - Given an array of N elements and each element can be equivalent to 10^9. There will be k queries, each query will be an integer X in between 0 to N-1 (both inclusive). For each query, you have to return the product of all the elements of the array % M except the element at position X.
 
 N <= 10^6
+
 Ai <= 10^9
+
 k <= 10^6
+
 0 <= X < N
 
 Example:
+
 Array - 2 4 5 6
+
 k=2
+
 X=1
+
 Output: 60 (2x5x6)
+
 X = 0
+
 Output: 120 (4x5x6)
 
 ##Round 1
