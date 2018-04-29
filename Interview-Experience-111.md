@@ -1,7 +1,6 @@
 # 2018
 ## Software Engineer
 
-There were 4 rounds- 2 telephonic and 2 Onsite.
 **Round 1 (Telephonic)-** 1 hour 
 
 This was kind of an introductory round. You will be asked questions based on things mentioned in your resume and some DS/Algo questions.
