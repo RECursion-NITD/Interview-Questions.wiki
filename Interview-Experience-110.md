@@ -1,7 +1,7 @@
 # 2018
 ## Software Engineer
 
-**Round 1 (Telephonic)- **
+**Round 1 (Telephonic)-**
 
 * Asked questions from my projects, internships, questions like what is the most challenging thing you've faced in the projects & how did you solve that?
 * Then asked the typical interview question - what happens when you type a url & press enter
