@@ -35,7 +35,7 @@ Tell the optimal strategy to come out of the 2D plane.
 
 
 
-**Round 4 (Co--ounder Round)-**
+**Round 4 (Onsite, Co-founder Round)-**
 
 * Tell about yourself.
 * Why Toppr?
