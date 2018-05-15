@@ -3,7 +3,7 @@
 
 **Round 1-** The Selection process started with an Online Coding round.
 
-2 Coding Questions: (i) Dynamic Programming (ii) Array 
+* 2 Coding Questions: (i) Dynamic Programming (ii) Array 
 
 **Round 2-**  Technical interview
 
