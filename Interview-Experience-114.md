@@ -15,8 +15,8 @@ Read https://www.geeksforgeeks.org/function-to-check-if-a-singly-linked-list-is-
 
 There were 40 students in total. They were divided into 10 groups of 4 each. Each group was assigned a mentor and were seated in different rooms. This is a written coding round. Though there are 4 members in each group, don't mistake this round to be a team round. You compete with the rest, not work with them. Firstly a question is given and 10 minutes are provided to solve that problem. Once 10 minutes are over, you have got to explain your approach to the mentor. It should include your understanding of the problem, your approach, corner cases and your final idea. After the mentor is done with discussing the solution with all the members, second question is given. 20 minutes are provided to solve this problem. After discussing the solution, the round ends. Results are declared after 30 minutes.
 
-* Question 1: Implement Deep Copy
-*             Read https://www.hackerearth.com/practice/notes/deep-copy-and-shallow-copy/
+* Question 1: Implement Deep Copy.
+Read https://www.hackerearth.com/practice/notes/deep-copy-and-shallow-copy/
 * Question 2: Let's say you are given a stream of tweets. At any point of time, top k tweets must be shown on the screen. Now, I must mention that this is all the mentor said. Now it's your responsibility to talk to the mentor and understand the question completely before jumping to the solution. After clarification, the question meant, each tweet will have a description, likes, retweets. Now you have got to be able to write a module which displays top 5(k=5 lets say) tweets on the screen, based on likes.
 Read https://www.geeksforgeeks.org/find-the-k-most-frequent-words-from-a-file/
 Read https://www.geeksforgeeks.org/find-top-k-or-most-frequent-numbers-in-a-stream/
