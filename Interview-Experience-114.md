@@ -7,8 +7,9 @@ An employee( alumnus of our college ) had taken CVs of interested students from 
 
 * Question 1: Basic question on Strings. Cake walk completely.
 * Question 2: Easy question on Linked List. Adding two numbers. Read https://www.geeksforgeeks.org/sum-of-two-linked-lists/
-* Question 3: Intermediate question on Linked List. Cant remember the exact question but it was primary based on finding the mid point, followed by some other operations. Read https://www.geeksforgeeks.org/write-a-c-function-to-print-the-middle-of-the-linked-list/
-Read https://www.geeksforgeeks.org/function-to-check-if-a-singly-linked-list-is-palindrome/
+* Question 3: Intermediate question on Linked List. Cant remember the exact question but it was primary based on finding the mid point, followed by some other operations. 
+Read https://www.geeksforgeeks.org/write-a-c-function-to-print-the-middle-of-the-linked-list/ .
+Read https://www.geeksforgeeks.org/function-to-check-if-a-singly-linked-list-is-palindrome/ .
 
 
 **Round 2 -** Group Fly Round (Onsite)
