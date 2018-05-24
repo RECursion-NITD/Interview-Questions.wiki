@@ -18,8 +18,8 @@ There were 40 students in total. They were divided into 10 groups of 4 each. Eac
 * Question 1: Implement Deep Copy.
 Read https://www.hackerearth.com/practice/notes/deep-copy-and-shallow-copy/
 * Question 2: Let's say you are given a stream of tweets. At any point of time, top k tweets must be shown on the screen. Now, I must mention that this is all the mentor said. Now it's your responsibility to talk to the mentor and understand the question completely before jumping to the solution. After clarification, the question meant, each tweet will have a description, likes, retweets. Now you have got to be able to write a module which displays top 5(k=5 lets say) tweets on the screen, based on likes.
-Read https://www.geeksforgeeks.org/find-the-k-most-frequent-words-from-a-file/
-Read https://www.geeksforgeeks.org/find-top-k-or-most-frequent-numbers-in-a-stream/
+Read https://www.geeksforgeeks.org/find-the-k-most-frequent-words-from-a-file/ .
+Read https://www.geeksforgeeks.org/find-top-k-or-most-frequent-numbers-in-a-stream/ .
 
 15 people were selected for the next set of rounds.
 
