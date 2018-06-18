@@ -29,34 +29,34 @@ We could use our own laptop using any IDE of our choice. We could use any langua
 * Explain why access token is not sent at step 3
 
 * Once the authorization is done, we do not need to enter the password every time we open a new page. How does the browser authenticate these future requests? 
-Ans. Session
+_Ans. Session_
 
 * How session works? 
-Ans. Cookie
+_Ans. Cookie_
 
 * With every request browser sends something to the server or not?
-Ans. Cookie  - sessionid
+_Ans. Cookie  - sessionid_
 
 * If we do not allow the browser to store anything then how can we do this authentication?
-Ans. Yes, use DOM/URL to store token
+_Ans. Yes, use DOM/URL to store token_
 
 * If your web app has to handle millions of users what problem you are going to face first and how would you solve it first.
-Ans.If we rank computer components according to speed:
-    CPU (registers) - fastest
-    Cache
-    Primary Memory
-    Network
-    Disk - slowest
-    So we need to avoid the disk first. Then we need to optimize the network
+_Ans.If we rank computer components according to speed:_
+    _CPU (registers) - fastest_
+    _Cache_
+    _Primary Memory_
+    _Network_
+    _Disk - slowest_
+    _So we need to avoid the disk first. Then we need to optimize the network_
 
 * How to avoid the disk.
-Ans. Cache - memcache, redis, cache the frequently used data and static assets that are always used.
+_Ans. Cache - memcache, redis, cache the frequently used data and static assets that are always used._
 
 * How update the cache? (cache replacement policy)
-Ans. LRU
+_Ans. LRU_
 
 * How to update the cache when developers make changes.
 
 * What would be the first step to avoid network bottleneck.
-Ans. Load balancers
+_Ans. Load balancers_
 
