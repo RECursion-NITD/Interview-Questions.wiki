@@ -42,12 +42,13 @@ _Ans. Yes, use DOM/URL to store token_
 
 * If your web app has to handle millions of users what problem you are going to face first and how would you solve it first.
 _Ans.If we rank computer components according to speed:_
-    _CPU (registers) - fastest_
-    _Cache_
-    _Primary Memory_
-    _Network_
-    _Disk - slowest_
-    _So we need to avoid the disk first. Then we need to optimize the network_
+1. CPU (registers) - fastest
+2. Cache
+3. Primary Memory
+4. Network
+5. Disk - slowest
+
+So we need to avoid the disk first. Then we need to optimize the network
 
 * How to avoid the disk.
 _Ans. Cache - memcache, redis, cache the frequently used data and static assets that are always used._
