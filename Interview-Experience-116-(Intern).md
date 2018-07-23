@@ -10,7 +10,6 @@ Given two integer arrays p and q of sizes m and n, return the minimum value of (
 
 Constraints:
 1< m, n <= 100000
----
 
 2. 
 Marks: 40
@@ -24,7 +23,6 @@ i. Insert a new character.
 ii. Replace a character with another character.
 
 return the minimum no. of operations required to make the given string in flow.
----
 
 **Interview Round 1 -** About 50 mins
 
