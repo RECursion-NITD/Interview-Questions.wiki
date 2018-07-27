@@ -3,7 +3,7 @@
 
 CV shortlisting is the initial process. Then after they will call you for f2f. 
 
-**Round 1 -**Technical 
+**Round 1 -** Technical 
 
 Focus was on DS and OOPS. 
 
