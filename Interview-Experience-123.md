@@ -1,6 +1,5 @@
 # 2018
-## Microsoft
-
+## Software Engineer
 "**First round: Online round**
 
 3 questions were asked and 75 minutes were given
