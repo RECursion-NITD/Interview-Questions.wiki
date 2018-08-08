@@ -6,7 +6,9 @@ It is an online Technical round in which three coding questions asked all of the
 i) Round of Integers eg: 
 INPUT - 138, 134, 265
 OUTPUT - 140, 130,  270
+
 ii) Find Day of any given date
+
 iii) Linked list :- 
 INPUT - 1->2->3->4->5->6
 Output - 1->6->2->5->3->4
