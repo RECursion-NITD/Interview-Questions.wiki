@@ -35,7 +35,7 @@ Then he told me to design an Application for a Techno-environmental organization
 Basically, you have to design a user-interface on A4-sheet. Don't worry this is the easiest task you got during Interview but yes while explaining your design to interviewer use some technical words about which you have a little knowledge at least.  Then some rapid-fire questions on Object-oriented programming. Then he told me to ask if any queries, questions etc... I asked some questions and  Finally, my Interview ends again with a handshake.
 I can't explain in words how good is this Interviewer.
 
-Round 5:
+**Round 5:**
 This is the last round takes place for almost 1hr.
 Starting with my name, strength, favorite subject etc then he asks 2 puzzle question and finally, questions about my Google Summer of Code Project almost 30min discussion on my project and then some basic C programming language question and again what you see in this Organisation. Why This company? /.\  Please attend the Preplacement talk because they ask questions from that also and what is your experience for today like basic questions etc......and finally ended with good night /.\ It's almost 2:30 am xD:)..  Again Yes this Interviewer is the coolest person I ever met.
 
