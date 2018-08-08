@@ -3,12 +3,14 @@
 
 "**Round 1 : Online Coding round on CoCubes**
 Q1) Given a String find the average value of the string. Average is caluated using the ASCII values of the characters of the string.
+
 Q2) Given n find the no of binary strings of length n which does not contain consecutive 1's.
 Ex : 
 n = 1 O/P = 2 (0 , 1)
 n = 2 O/P = 3 (00,10,01)
 n = 3 O/P = 5 (000,001,010,101,100)
 this problem is similar to finding the nth fibonacci number with fib(1) = 2 , fib(2) = 3
+
 
 Q3) https://www.geeksforgeeks.org/delete-n-nodes-after-m-nodes-of-a-linked-list/
 
