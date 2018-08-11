@@ -22,7 +22,7 @@ How I would  manage to work with so many people when I have no prior interns.
 Lastly he asked me if I had any questions for him.
 I asked a couple of questions that I had in mind and then we shook hands and I left.
 
-Soon enough i was told that I was selected for the HR round.
+Soon enough I was told that I was selected for the HR round.
 
 **Round 3 -** HR round
 The HR asked me about my hobbies,family background.
