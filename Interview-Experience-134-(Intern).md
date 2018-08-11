@@ -3,7 +3,7 @@
 
 There were 3 Rounds in all
 
-**Round 1-** Online Coding Round
+**Round 1-** Online Coding Round.
 There were two questions :
 * You will be given a number and you have to find the next just greater number.
 * It was a typical source-destination problem of a matrix. You had to find the number of steps required to move from source to destination.
