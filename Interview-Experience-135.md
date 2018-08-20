@@ -9,7 +9,8 @@ This round was conducted on Hackerearth which comprised of 2 coding questions an
 Example:
 * {(}(}
 * {{([])}}
-Output:
+
+Output
 * NO
 * YES
 
