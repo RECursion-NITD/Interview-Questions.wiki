@@ -16,9 +16,9 @@ YES
 2.Given a string s count no of subsequences which is starting with x and ending with y.
 
 Example:
-s=”abc”
-x=a
-y=c
+ s = ”abc”
+ x = a
+ y = c
 
 Output:
 2
@@ -43,7 +43,7 @@ This question was so simple I did that in a few minutes.He asked me to write the
 
 After 30 minutes results came out and I was selected for the next technical round.
 
-Round-3:
+**Round 3 -**
         
 The interview started with tell me about yourself. She asked me about how was my previous technical round.
 
