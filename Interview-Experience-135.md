@@ -7,17 +7,17 @@ This round was conducted on Hackerearth which comprised of 2 coding questions an
 1.Given a string of parentheses find if the string is balanced or not.
 
 Example:
-{(}(}
-{{([])}}
+* {(}(}
+* {{([])}}
 Output:
-NO
-YES
+* NO
+* YES
 
 2.Given a string s count no of subsequences which is starting with x and ending with y.
 
 Example:
- s = ”abc”
- x = a
+ s = ”abc” ,
+ x = a ,
  y = c
 
 Output:
@@ -35,7 +35,7 @@ https://www.geeksforgeeks.org/transform-bst-sum-tree/
 
 I gave him reverse inorder traversal approach using recursion. After explaining the answer he asked me to write the code which I did in 2-3 minutes.He asked me to do a dry run of code against a test case. He was satisfied with my answer. Before he moved to second question I told him I can do this without taking any recursive space or stack. I gave him reverse morris inorder traversal approach. He was pretty impressed by my approach and after that he moved to next question.
 
-2.Rearrange a given Linked list.
+2. Rearrange a given Linked list.
 
 https://www.geeksforgeeks.org/rearrange-a-given-linked-list-in-place/
 
@@ -49,13 +49,13 @@ The interview started with tell me about yourself. She asked me about how was my
 
 She asked my what is my weakness. I told her I am not good at DP. Then she asked me some DP questions. :P
 
-1.Minimum Cost Path 
+1. Minimum Cost Path 
 
 https://www.geeksforgeeks.org/min-cost-path-dp-6/
 
 Firstly She gave me a test case and I had to find the min cost path .After that she asked me to write down the code .I did that in 5 minutes.She asked me to write test cases and do a dry run for the test cases which I had written.
 
-2.Coin Change Problem
+2. Coin Change Problem
 
 https://www.geeksforgeeks.org/coin-change-dp-7/
 
@@ -80,27 +80,27 @@ After that she told me that you are really good at designing.
 
 Then she gave me a few coding questions.
 
-1.Find next greater number using same set of digits.
+1. Find next greater number using same set of digits.
 
 https://www.geeksforgeeks.org/find-next-greater-number-set-digits/
 
 She just asked me how will you approach this question.I told her the logic but she didn’t ask me to  code .
 
-2.Then she gave me some tree and linked list questions which were pretty simple.
+2. Then she gave me some tree and linked list questions which were pretty simple.
 
-3.This question was similar to minimum time required to rot all oranges.
+3. This question was similar to minimum time required to rot all oranges.
 
 https://www.geeksforgeeks.org/minimum-time-required-so-that-all-oranges-become-rotten/
 
 I gave her BFS approach.
 
-4.Print all permutations of a given String
+4. Print all permutations of a given String
 
 https://www.geeksforgeeks.org/write-a-c-program-to-print-all-permutations-of-a-given-string/
 
 I gave her recursive approach and after that she asked me to code and calculate the running time complexity.
 
-5.Sort an array of 0’s ,1’s and 2’s.
+5. Sort an array of 0’s ,1’s and 2’s.
 
 https://www.geeksforgeeks.org/sort-an-array-of-0s-1s-and-2s/
 
