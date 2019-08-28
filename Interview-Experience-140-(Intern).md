@@ -16,7 +16,7 @@ Favourite data structure? Real life example of using my favourite data structure
 Memory handling in C++. Phone directory (searching and insertion):Had a good discussion on this topic. Hash Table : Good discussion on this topic.
 Discussion of my project.
 
-**Round 3(Technical and HR): **
+**Round 3(Technical and HR):**
 Give your educational journey right from the beginning. Why did I choose to study in this college. Then he asked to explain my project in depth and also my role in it. On YouTube how would I suggest videos to the users. Design a model for the interview process which was going on in that place, how I would design an algorithm which would allocate students to interviewer. Then we had a casual talk about the work culture at the organisation and the projects I would like to work. And that is all.
 
 
