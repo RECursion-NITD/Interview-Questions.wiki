@@ -36,19 +36,19 @@
         red ball is maximum?
 
 **Round 4:(Technical Part 2 ,30 mins)**
-    *   First they ask give me your introduction after that they ask question based on 
-       tree 
-    1.  To find n-1 th maximum element from tree?
-    2.  How we decide we have to apply dfs or bfs  on the given tree/graph problem
-    3.  Process the mechanism of stack in dfs?
-    4.  What is difference between abstract base class and derived class?
-    5.  Write a program for given a  number  n,and a digit r and we have to find the 
-        numbers from 1 to n which having r in it and return its count and array 
-        containing these numbers.
-    6.  Then they ask question from your subject
-        COA(Computer Organization and architecture):
-        What happen when computer are starting and describe it process and 
-        memory management?
+* First they ask give me your introduction after that they ask question based on 
+        tree 
+1. To find n-1 th maximum element from tree?
+2. How we decide we have to apply dfs or bfs  on the given tree/graph problem
+3. Process the mechanism of stack in dfs?
+4. What is difference between abstract base class and derived class?
+5. Write a program for given a  number  n,and a digit r and we have to find the 
+   numbers from 1 to n which having r in it and return its count and array 
+   containing these numbers.
+6. Then they ask question from your subject
+   COA(Computer Organization and architecture):
+   What happen when computer are starting and describe it process and 
+   memory management?
 
 
 **Round 5:(HR Round,20-30 mins)**
