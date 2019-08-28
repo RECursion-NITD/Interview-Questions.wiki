@@ -7,12 +7,12 @@
        if we take two indices i and j of one string swap with only if i%2 and j%2  is 
       same   and if after swapping two strings are equal  they said to be same else 
        they  said to be different. Return the number of distinct strings.
-    2. There are n students and k toffee .We have to distribute this k toffee 
+   2. There are n students and k toffee .We have to distribute this k toffee 
         between n students such that in first round 1,2,3,4,......,n-1,n toffees
         in second round 1st student should get n+1,n+2,n+3,......,n+n-1,2n,toffee
         they get we do until all toffees are distributed. Output the final array the 
         number of toffee ith student is a[i].
-    3. Based on DP /BFS
+   3. Based on DP /BFS
 
 
 **Round 2:(Group Fly Round ,45 mins)**
@@ -24,10 +24,10 @@
   element of array.
 
 **Round 3:(Technical Part 1 ,30 mins)**
-   *  Starting from the OOPS concepts ,inheritance in classes (base class,derived 
-    class ),virtual function ,abstract virtual function ,their implementation and 
-    use and how run time binding happen.
-   Then they ask question from algorithm and data structure problem .
+    *  Starting from the OOPS concepts ,inheritance in classes (base class,derived 
+      class ),virtual function ,abstract virtual function ,their implementation and 
+      use and how run time binding happen.
+      Then they ask question from algorithm and data structure problem .
     1. Tree(Return the node where the bst validation fails)
     2. Find the number of triangle form from given 3 sides length we can use 
        any side multiple number of times.
