@@ -24,7 +24,7 @@
   element of array.
 
 **Round 3:(Technical Part 1 ,30 mins)**
-    *  Starting from the OOPS concepts ,inheritance in classes (base class,derived 
+ * Starting from the OOPS concepts ,inheritance in classes (base class,derived 
        class ),virtual function ,abstract virtual function ,their implementation and 
        use and how run time binding happen.
        Then they ask question from algorithm and data structure problem .
