@@ -2,7 +2,7 @@
 ## Software Development
 
 "**Round 1:(Online Coding Round ,1.5 hrs)**
-   0. There is three question in this round
+   *  There is three question in this round
    1. Given an array of strings .Select any two strings of array it is said to be same 
        if we take two indices i and j of one string swap with only if i%2 and j%2  is 
       same   and if after swapping two strings are equal  they said to be same else 
@@ -24,7 +24,7 @@
   element of array.
 
 **Round 3:(Technical Part 1 ,30 mins)**
-    Starting from the OOPS concepts ,inheritance in classes (base class,derived 
+   *  Starting from the OOPS concepts ,inheritance in classes (base class,derived 
     class ),virtual function ,abstract virtual function ,their implementation and 
     use and how run time binding happen.
    Then they ask question from algorithm and data structure problem .
@@ -36,7 +36,7 @@
         red ball is maximum?
 
 **Round 4:(Technical Part 2 ,30 mins)**
-    First they ask give me your introduction after that they ask question based on 
+    *  First they ask give me your introduction after that they ask question based on 
     tree -
     1. To find n-1 th maximum element from tree?
     2. How we decide we have to apply dfs or bfs  on the given tree/graph problem
@@ -52,11 +52,11 @@
 
 
 **Round 5:(HR Round,20-30 mins)**
-    . : First they ask to give introduction
-    . : Then question from my project
-    . : Describe whatever have you done in your project and explain all the things
-    . : Tell about Microsoft .Why do you want to join Microsoft?
-    . : Also in each round they will give the chance if you have any question for  
+   *  First they ask to give introduction
+   *    Then question from my project
+   * Describe whatever have you done in your project and explain all the things
+   * Tell about Microsoft .Why do you want to join Microsoft?
+   * Also in each round they will give the chance if you have any question for  
       him/her  you feel free to ask whatever you are thinking at that time don't shy?
 
 "
