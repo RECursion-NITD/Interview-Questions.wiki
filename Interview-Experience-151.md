@@ -22,8 +22,7 @@ The written round had 2 parts. 1st part contained 7 puzzles and logical reasonin
 
 21 students were shortlisted for the next round.
 
-**Round 3:(Technical Part 1 ,45 mins)**
-n the 3rd round interviewer asked me question from oops(function overloading, constructors, polymorphism) data structures(http://geeksforgeeks.org/longest-span-sum-two-binary-arrays/ + http://geeksforgeeks.org/rearrange-a-linked-list-such-that-all-even-and-odd-positioned-nodes-are-together/ + questions on binary search and graphs) and puzzles.
+
 
 **F2F - Technical (1 hour 45 minutes)**
 
