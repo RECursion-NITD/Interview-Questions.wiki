@@ -25,9 +25,9 @@
 
 **Round 3:(Technical Part 1 ,30 mins)**
     *  Starting from the OOPS concepts ,inheritance in classes (base class,derived 
-      class ),virtual function ,abstract virtual function ,their implementation and 
-      use and how run time binding happen.
-      Then they ask question from algorithm and data structure problem .
+       class ),virtual function ,abstract virtual function ,their implementation and 
+       use and how run time binding happen.
+       Then they ask question from algorithm and data structure problem .
     1. Tree(Return the node where the bst validation fails)
     2. Find the number of triangle form from given 3 sides length we can use 
        any side multiple number of times.
@@ -37,7 +37,7 @@
 
 **Round 4:(Technical Part 2 ,30 mins)**
     *  First they ask give me your introduction after that they ask question based on 
-    tree -
+       tree 
     1. To find n-1 th maximum element from tree?
     2. How we decide we have to apply dfs or bfs  on the given tree/graph problem
     3. Process the mechanism of stack in dfs?
