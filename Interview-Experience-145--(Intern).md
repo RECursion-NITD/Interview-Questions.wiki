@@ -28,10 +28,10 @@
        class ),virtual function ,abstract virtual function ,their implementation and 
        use and how run time binding happen.
        Then they ask question from algorithm and data structure problem .
-    1. Tree(Return the node where the bst validation fails)
-    2. Find the number of triangle form from given 3 sides length we can use 
+ 1.  Tree(Return the node where the bst validation fails)
+ 2.  Find the number of triangle form from given 3 sides length we can use 
        any side multiple number of times.
-    3. (Based on Probability ) Given the two empty boxes and two piles of infinite 
+ 3.  (Based on Probability ) Given the two empty boxes and two piles of infinite 
         red and blue balls .How we fill these two empty boxes such that selection of 
         red ball is maximum?
 
