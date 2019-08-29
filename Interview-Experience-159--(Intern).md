@@ -5,7 +5,7 @@
 
     Questions related to Data Structure
 
-**Round 3: **
+**Round 3:**
 
     Questions related to Data Structure and Internships mentioned in the CV.
 
